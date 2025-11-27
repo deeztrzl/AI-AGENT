@@ -1,0 +1,5 @@
+requests==2.31.0
+colorama==0.4.6
+PyPDF2==3.0.1
+python-docx==0.8.11
+PyCryptodome==3.19.0
